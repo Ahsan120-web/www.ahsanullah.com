@@ -20,7 +20,7 @@
     name: "Ahsanullah",
     brandName: "AHSAN ULLAH",
     email: "biahsanullah5@gmail.com",
-    domain: "www.ahsanullah.com",
+    domain: "ahsan120-web.github.io/www.ahsanullah.com",
     formEndpoint: "",
     defaultSocials: [
       { id: "behance", label: "Behance", url: "https://www.behance.net/ahsanullah" },
