@@ -1737,3 +1737,9 @@ ul {
     padding-block: 4rem;
   }
 }
+
+/* Studio-only controls: hidden from public visitors unless ?studio=1 is active */
+body:not(.studio-mode) .studio-only {
+  display: none !important;
+}
+

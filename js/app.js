@@ -289,7 +289,7 @@
           <strong>${escapeHtml(item.title)}</strong>
           <span>${escapeHtml(item.client || "International Client")}</span>
         </div>
-        <span style="font-size:0.72rem; color: rgba(255,255,255,0.65);">Upload image to replace preview</span>
+        <span style="font-size:0.72rem; color: rgba(255,255,255,0.65);">Case Study Preview</span>
       </div>
     `;
   }
@@ -323,7 +323,7 @@
             <button type="button" class="btn btn-primary btn-sm" data-action="preview" data-id="${escapeHtml(item.id)}">
               View Project
             </button>
-            <button type="button" class="btn btn-outline btn-sm" data-action="replace" data-id="${escapeHtml(item.id)}">
+            <button type="button" class="btn btn-outline btn-sm studio-only" data-action="replace" data-id="${escapeHtml(item.id)}">
               Replace Image
             </button>
           </div>
@@ -706,6 +706,10 @@
 
   /* ---------- Footer Year & Boot ---------- */
   function init() {
+    if (new URLSearchParams(window.location.search).get("studio") === "1") {
+      document.body.classList.add("studio-mode");
+    }
+
     const yearEl = document.getElementById("currentYear");
     if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
